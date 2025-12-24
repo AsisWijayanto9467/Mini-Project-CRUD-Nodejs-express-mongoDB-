@@ -1,0 +1,16 @@
+
+    <h1>Hello World!</h1>
+    <h3>Wowo this really change how i loo <%= nama %></h3>
+    <p>Welcome to my site brother</p>
+
+    <h4>Daftar Mahasiswa</h4>
+    <% if (mahasiswa.length < 1) { %>
+        <p>Data Mahasiswa Belum Ditambahkan</p>
+    <% } else { %>
+        <% mahasiswa.forEach(mhs => { %>
+            <ul>
+                <li>Nama : <%= mhs.nama %></li>
+                <li>Email : <%= mhs.email %></li>
+            </ul>
+        <% }) %>
+    <% } %>

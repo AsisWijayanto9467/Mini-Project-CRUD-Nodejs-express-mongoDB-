@@ -8,5 +8,4 @@ Project CRUD sederhana menggunakan Node.js, Express, dan MongoDB.
 - MongoDB (Mongoose)
 
 ## Run
-npm install
-npm start
+node app
